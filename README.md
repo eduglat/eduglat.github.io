@@ -30,6 +30,7 @@ Los originales de Gemini van en `_originales/`, que no se sube a GitHub. Se proc
 | `img/eduglat-logo.webp` | Isotipo junto al nombre | 256 × 256, fondo transparente |
 | `img/favicon-32.png`, `img/favicon-192.png` | Ícono de la pestaña y del celular | Se sacan del isotipo |
 | `img/portada.webp` | Ilustración principal | 1200 × 675 |
+| `img/portada-compartir.jpg` | La misma ilustración en JPG, para la vista previa al compartir el enlace (`og:image`) | 1200 × 675 |
 | `img/proximamente.webp` | Tarjeta «Nuevos proyectos» | 256 × 256 |
 
 Mientras falte una imagen, la página se ve completa sin ella.
