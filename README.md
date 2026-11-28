@@ -11,6 +11,7 @@ Web de todos los proyectos de Eduglat, publicada con GitHub Pages en **https://e
 | `lectio-privacidad/` | https://eduglat.github.io/lectio-privacidad/ | Política de privacidad y `terminos.html` de LECTIO |
 | `lectio-prueba/` | https://eduglat.github.io/lectio-prueba/ | Instrucciones para los testers (con `noindex`) |
 | `img/` | | Imágenes de la portada |
+| `fuentes/` | | Literata, la tipografía de Eduglat, con su licencia (`LEEME.txt`) |
 
 **No cambiar de lugar `lectio-privacidad/` ni `lectio-prueba/`:** esas direcciones están dentro de la app publicada y en Play Console.
 

@@ -1,0 +1,15 @@
+literata-latin.woff2 es la fuente Literata (The Literata Project Authors,
+https://github.com/googlefonts/literata) tal como la sirve Google Fonts para
+el alfabeto latino: incluye los acentos y signos del español (á é í ó ú ñ ü ¿ ¡).
+Es variable: pesos de 400 (normal) a 700 (negrita) y tamaño óptico de 7 a 72.
+Es la tipografía de Eduglat (manual de marca, elegida el 28-nov-2026).
+
+Uso en CSS:
+@font-face {
+  font-family: "Literata";
+  src: url("https://eduglat.github.io/fuentes/literata-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+Licencia: SIL Open Font License 1.1 (OFL.txt).
