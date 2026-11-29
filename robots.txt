@@ -1,0 +1,6 @@
+# Web de Eduglat: los buscadores pueden leer todo.
+# /lectio-prueba/ (instrucciones para testers) lleva noindex en la propia página.
+User-agent: *
+Allow: /
+
+Sitemap: https://eduglat.github.io/sitemap.xml
