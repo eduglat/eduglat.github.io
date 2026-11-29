@@ -21,6 +21,8 @@ Web de todos los proyectos de Eduglat, publicada con GitHub Pages en **https://e
 
 `.nojekyll` evita que GitHub procese los archivos: se publican tal cual.
 
+`robots.txt` y `sitemap.xml` ayudan a los buscadores. El sitemap lista la portada, `/lectio/` y la política con sus términos (no `/lectio-prueba/`, que lleva `noindex`). **Al publicar una página nueva o cambiar el texto de una, se actualiza su `<lastmod>`** (fecha del cambio del texto, como la «Última actualización»).
+
 ## Imágenes de la portada
 
 Los originales de Gemini van en `_originales/`, que no se sube a GitHub. Se procesan con `python herramientas/preparar_imagenes.py` (necesita Pillow y numpy), que los deja en `img/`:
