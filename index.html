@@ -14,11 +14,16 @@
 <meta property="og:image:height" content="675">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="img/favicon-192.png">
+<link rel="preload" href="fuentes/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  /* Literata, la tipografía de Eduglat (manual de marca §2.3); el subconjunto latino trae el español */
+  @font-face { font-family: "Literata"; src: url("fuentes/literata-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
   :root {
     color-scheme: light dark;
     --fondo: #f7f3ec; --tarjeta: #fffdf8; --texto: #22302d; --suave: #5c6b66;
     --mar: #2e6b63; --mar-claro: #dcebe7; --coral: #d9704f; --linea: #e4ddd0;
+    --letra: "Literata", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
@@ -28,10 +33,10 @@
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--fondo); color: var(--texto);
-         font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+         font: 1.0625rem/1.6 var(--letra); }
   a { color: var(--mar); }
   .contenedor { max-width: 68rem; margin: 0 auto; padding: 0 1rem; }
-  h1, h2, h3 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; line-height: 1.2; margin: 0 0 .6rem; }
+  h1, h2, h3 { font-family: var(--letra); line-height: 1.2; margin: 0 0 .6rem; }
 
   header { padding: 1.25rem 0; }
   .marca { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--texto); }
@@ -40,14 +45,14 @@
     /* El verde del isotipo se pierde sobre el fondo oscuro: va sobre un círculo claro */
     :root:not([data-theme="light"]) .marca img { background: #f7f3ec; border-radius: 50%; padding: 4px; }
   }
-  .marca span { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.6rem; font-weight: 700; letter-spacing: .01em; }
+  .marca span { font-family: var(--letra); font-size: 1.6rem; font-weight: 700; letter-spacing: .01em; }
 
   .portada { display: grid; gap: 2rem; align-items: center; padding: 2rem 1rem 3rem; }
   .portada h1 { font-size: clamp(2rem, 6vw, 3.2rem); }
   .portada p { color: var(--suave); font-size: 1.15rem; max-width: 34rem; margin: 0 0 1.4rem; }
   .portada img { width: 100%; height: auto; border-radius: 22px; display: block; }
   .boton { display: inline-block; background: var(--mar); color: var(--fondo); text-decoration: none;
-           padding: .8rem 1.4rem; border-radius: 999px; font-weight: 600; }
+           padding: .8rem 1.4rem; border-radius: 999px; font-weight: 600; font-family: var(--ui); }
   @media (min-width: 820px) { .portada { grid-template-columns: 1.05fr 1fr; padding-top: 3rem; } }
 
   section { padding: 2.5rem 0; }
@@ -60,7 +65,7 @@
   .proyecto .cabeza { display: flex; align-items: center; gap: 1rem; }
   .proyecto .cabeza img { width: 72px; height: 72px; border-radius: 18px; flex: none; }
   .proyecto h3 { font-size: 1.5rem; margin: 0; }
-  .etiqueta { display: inline-block; background: var(--mar-claro); color: var(--mar); font-size: .85rem;
+  .etiqueta { display: inline-block; font-family: var(--ui); background: var(--mar-claro); color: var(--mar); font-size: .85rem;
               font-weight: 600; padding: .15rem .65rem; border-radius: 999px; }
   .proyecto p { margin: 0; color: var(--suave); }
   .proyecto .enlaces { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin-top: auto; padding-top: .4rem; }
