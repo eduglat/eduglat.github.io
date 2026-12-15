@@ -47,4 +47,4 @@ Mientras falte una imagen, la página se ve completa sin ella.
 2. **`portada`**: *Ilustra una escena tranquila de aprendizaje: una niña y una persona adulta sentadas en el suelo, de perfil, mirando juntas un libro abierto. A su alrededor, algunos objetos que sugieren curiosidad y ciencia: una lupa sobre una piedra con capas de colores, una planta que crece en una maceta, unas hojas y pequeñas estrellas. Fondo arena liso con una forma orgánica verde mar claro detrás de los personajes. Composición horizontal 16:9 con los personajes un poco a la derecha.*
 3. **`proximamente`**: *Dibuja una semilla en la tierra de la que sale un brote pequeño, con una brújula diminuta y una hoja al lado, como símbolo de algo nuevo que está creciendo. Centrado, ocupando el 70 % del cuadro, sobre fondo arena liso (#F7F3EC). Formato cuadrado 1:1.*
 
-Guárdalas en `_originales/` con esos nombres (`eduglat-logo.png`, `portada.png`, `proximamente.png`).
+Guárdalas en `_originales/` con esos nombres, en `.png` o `.jpg` (`eduglat-logo.jpg`, `portada.jpg`, `proximamente.jpg`); el script acepta los dos formatos.
